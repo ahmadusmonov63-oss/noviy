@@ -1,0 +1,30 @@
+.h{
+    color: yellow;
+
+}
+
+.g{
+    color: green;
+}
+.div{
+    background-color: darkblue;
+}
+
+table{
+    border-collapse: collapse;
+}
+tr,th{
+    border: 1px solid yellow;
+    color: aliceblue;
+}
+.inp{
+    width: 100%;
+}
+.b{
+    background-color: yellow;
+    border-radius: 10px;
+width: 200px;
+}
+.p{
+    color: aliceblue;
+}
